@@ -1,0 +1,37 @@
+# Benchmark inputs and accounting
+[pP][rR][oO][mM][pP][tT].md
+SESSION_COST.md
+
+# Media and generated output
+*.[mM][pP]4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.tif
+*.tiff
+*.heic
+*.zip
+/film/
+/study/
+
+# Local builds and caches
+/falcon
+/flightcheck
+/pathcheck
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
